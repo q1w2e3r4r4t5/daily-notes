@@ -6,3 +6,4 @@ If you find these quick notes helpful, feel free to star this repo!
 
 ## Daily Log
 - **2026-12-23:** Set up this repo and kicked off my daily habit.
+- **2026-12-24:** Excel tip — Press `Ctrl + Shift + L` to turn filters on or off instantly on any table.
