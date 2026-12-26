@@ -8,3 +8,4 @@ If you find these quick notes helpful, feel free to star this repo!
 - **2026-12-23:** Set up this repo and kicked off my daily habit.
 - **2026-12-24:** Excel tip — Press `Ctrl + Shift + L` to turn filters on or off instantly on any table.
 - **2026-12-25:** Excel tip — Select a row or column of numbers and press `Alt + =` to insert an instant `SUM` formula.
+- **2026-12-26:** GitHub tip — Press `.` (dot) on any repo page to open it instantly in a lightweight browser code editor (github.dev).
