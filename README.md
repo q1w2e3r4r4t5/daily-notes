@@ -12,3 +12,4 @@ If you find these quick notes helpful, feel free to star this repo!
 - **2026-12-27:** Excel tip — Press `Ctrl + ;` for today's date and `Ctrl + Shift + ;` for the current time (static stamp).
 - **2026-12-28:** Excel tip — Type one example in the next column and press `Ctrl + E` (Flash Fill) to split or format an entire list automatically without formulas.
 - **2026-12-29:** Excel tip — Press `F4` while editing a formula to lock a cell reference (`$A$1`) so it doesn't shift when you drag or copy the formula.
+- **2026-12-30:** Productivity tip — Press `Win + V` (Windows) to open Clipboard History and paste anything you copied earlier, not just the last item.
